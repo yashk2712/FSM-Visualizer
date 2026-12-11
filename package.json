@@ -1,0 +1,16 @@
+{
+  "name": "fsm-visualizer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Finite state machine visualizer",
+  "workspaces": [
+    "fsm-simulator/backend",
+    "fsm-simulator/frontend"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace=fsm-simulator-backend",
+    "dev:frontend": "npm run dev --workspace=fsm-simulator-frontend",
+    "build": "npm run build --workspace=fsm-simulator-frontend",
+    "start:backend": "npm start --workspace=fsm-simulator-backend"
+  }
+}
